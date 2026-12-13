@@ -1,0 +1,114 @@
+[
+    {
+        "fecha": "2026-12-01",
+        "grupo_muscular": "Pecho",
+        "ejercicio": "Press de banca plano",
+        "series": 4,
+        "repeticiones": 8,
+        "peso_kg": 75.0
+    },
+    {
+        "fecha": "2026-12-01",
+        "grupo_muscular": "Espalda",
+        "ejercicio": "Remo con barra",
+        "series": 4,
+        "repeticiones": 10,
+        "peso_kg": 60.0
+    },
+    {
+        "fecha": "2026-12-03",
+        "grupo_muscular": "Piernas",
+        "ejercicio": "Sentadilla libre",
+        "series": 4,
+        "repeticiones": 8,
+        "peso_kg": 90.0
+    },
+    {
+        "fecha": "2026-12-03",
+        "grupo_muscular": "Hombros",
+        "ejercicio": "Press militar con barra",
+        "series": 3,
+        "repeticiones": 10,
+        "peso_kg": 42.5
+    },
+    {
+        "fecha": "2026-12-06",
+        "grupo_muscular": "Pecho",
+        "ejercicio": "Press de banca plano",
+        "series": 4,
+        "repeticiones": 8,
+        "peso_kg": 80.0
+    },
+    {
+        "fecha": "2026-12-06",
+        "grupo_muscular": "Espalda",
+        "ejercicio": "Dominadas lastradas",
+        "series": 4,
+        "repeticiones": 6,
+        "peso_kg": 10.0
+    },
+    {
+        "fecha": "2026-12-09",
+        "grupo_muscular": "Piernas",
+        "ejercicio": "Sentadilla libre",
+        "series": 4,
+        "repeticiones": 6,
+        "peso_kg": 95.0
+    },
+    {
+        "fecha": "2026-12-09",
+        "grupo_muscular": "Espalda",
+        "ejercicio": "Peso muerto convencional",
+        "series": 3,
+        "repeticiones": 6,
+        "peso_kg": 110.0
+    },
+    {
+        "fecha": "2026-12-12",
+        "grupo_muscular": "Brazos",
+        "ejercicio": "Curl biceps",
+        "series": 3,
+        "repeticiones": 10,
+        "peso_kg": 12.0
+    },
+    {
+        "fecha": "2026-12-12",
+        "grupo_muscular": "Espalda",
+        "ejercicio": "Jalon al pecho",
+        "series": 3,
+        "repeticiones": 10,
+        "peso_kg": 77.0
+    },
+    {
+        "fecha": "2026-12-12",
+        "grupo_muscular": "Pecho",
+        "ejercicio": "Press banca",
+        "series": 3,
+        "repeticiones": 10,
+        "peso_kg": 60.0
+    },
+    {
+        "fecha": "2026-12-12",
+        "grupo_muscular": "Hombros",
+        "ejercicio": "Press militar",
+        "series": 3,
+        "repeticiones": 10,
+        "peso_kg": 32.0
+    },
+    {
+        "fecha": "2026-12-12",
+        "grupo_muscular": "Piernas",
+        "ejercicio": "Sentadillas",
+        "series": 3,
+        "repeticiones": 10,
+        "peso_kg": 60.0
+    },
+    {
+        "fecha": "2026-12-12",
+        "grupo_muscular": "Brazos",
+        "ejercicio": "Curl biceps",
+        "series": 3,
+        "repeticiones": 10,
+        "peso_kg": 12.0
+    }
+]
